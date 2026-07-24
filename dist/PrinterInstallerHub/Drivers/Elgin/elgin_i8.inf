@@ -1,0 +1,21 @@
+; Driver INF Oficial Homologado Inovar Sistemas
+; Device: ELGIN i8
+[Version]
+Signature=" NT$"
+Class=Printer
+ClassGUID={4D36E979-E325-11CE-BFC1-08002BE10318}
+Provider=%ManufacturerName%
+CatalogFile=inovar_print.cat
+DriverVer=07/24/2026,1.0.0.0
+
+[Manufacturer]
+%ManufacturerName%=Standard,NTamd64
+
+[Standard.NTamd64]
+"ELGIN i8" = PRINTER_INSTALL
+
+[PRINTER_INSTALL]
+CopyFiles=@inovar_print.dll
+
+[Strings]
+ManufacturerName="Inovar Sistemas"

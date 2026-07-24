@@ -1,0 +1,140 @@
+[
+  {
+    "Brand": "Elgin",
+    "Logo": "🖨",
+    "Models": [
+      {
+        "Name": "i8",
+        "Version": "3.1.2",
+        "Compatibility": "Windows 10/11 x64",
+        "DriverZip": "elgin_i8.zip",
+        "InfName": "elgin_i8.inf",
+        "DriverName": "ELGIN i8",
+        "DefaultPort": "USB",
+        "PaperWidth": "80mm",
+        "EscPosCut": "1D564200",
+        "EscPosDrawer": "1B700019FA"
+      },
+      {
+        "Name": "i9",
+        "Version": "3.2.5",
+        "Compatibility": "Windows 10/11 x64",
+        "DriverZip": "elgin_i9.zip",
+        "InfName": "elgin_i9.inf",
+        "DriverName": "ELGIN i9(USB)",
+        "DefaultPort": "USB",
+        "PaperWidth": "80mm",
+        "EscPosCut": "1D564200",
+        "EscPosDrawer": "1B700019FA"
+      },
+      {
+        "Name": "L42 PRO (Etiqueta)",
+        "Version": "1.4.1",
+        "Compatibility": "Windows 10/11 x64",
+        "DriverZip": "elgin_l42pro.zip",
+        "InfName": "elgin_l42.inf",
+        "DriverName": "Elgin L42 PRO",
+        "DefaultPort": "USB",
+        "PaperWidth": "80mm",
+        "EscPosCut": "",
+        "EscPosDrawer": ""
+      }
+    ]
+  },
+  {
+    "Brand": "Epson",
+    "Logo": "🖨",
+    "Models": [
+      {
+        "Name": "TM-T20III",
+        "Version": "5.1.0",
+        "Compatibility": "Windows 10/11 x64",
+        "DriverZip": "epson_t20iii.zip",
+        "InfName": "epson_t20iii.inf",
+        "DriverName": "EPSON TM-T20III Receipt",
+        "DefaultPort": "USB",
+        "PaperWidth": "80mm",
+        "EscPosCut": "1D564200",
+        "EscPosDrawer": "1B700019FA"
+      },
+      {
+        "Name": "TM-T20IIIL",
+        "Version": "5.0.8",
+        "Compatibility": "Windows 10/11 x64",
+        "DriverZip": "epson_t20iiil.zip",
+        "InfName": "epson_t20iiil.inf",
+        "DriverName": "EPSON TM-T20IIIL Receipt",
+        "DefaultPort": "USB",
+        "PaperWidth": "80mm",
+        "EscPosCut": "1D564200",
+        "EscPosDrawer": "1B700019FA"
+      }
+    ]
+  },
+  {
+    "Brand": "Bematech",
+    "Logo": "🖨",
+    "Models": [
+      {
+        "Name": "MP-4200TH",
+        "Version": "4.2.1",
+        "Compatibility": "Windows 10/11 x64",
+        "DriverZip": "bematech_4200.zip",
+        "InfName": "bema4200.inf",
+        "DriverName": "Bematech MP-4200 TH",
+        "DefaultPort": "USB",
+        "PaperWidth": "80mm",
+        "EscPosCut": "1B6D",
+        "EscPosDrawer": "1B700019FA"
+      }
+    ]
+  },
+  {
+    "Brand": "Zebra",
+    "Logo": "🖨",
+    "Models": [
+      {
+        "Name": "GC420t",
+        "Version": "8.4.2",
+        "Compatibility": "Windows 10/11 x64",
+        "DriverZip": "zebra_gc420t.zip",
+        "InfName": "zebra_gc420t.inf",
+        "DriverName": "Zebra GC420t",
+        "DefaultPort": "USB",
+        "PaperWidth": "80mm",
+        "EscPosCut": "",
+        "EscPosDrawer": ""
+      },
+      {
+        "Name": "GK420d",
+        "Version": "8.4.2",
+        "Compatibility": "Windows 10/11 x64",
+        "DriverZip": "zebra_gk420d.zip",
+        "InfName": "zebra_gk420d.inf",
+        "DriverName": "Zebra GK420d",
+        "DefaultPort": "USB",
+        "PaperWidth": "80mm",
+        "EscPosCut": "",
+        "EscPosDrawer": ""
+      }
+    ]
+  },
+  {
+    "Brand": "Argox",
+    "Logo": "🖨",
+    "Models": [
+      {
+        "Name": "OS-214 Plus",
+        "Version": "2.1.0",
+        "Compatibility": "Windows 10/11 x64",
+        "DriverZip": "argox_os214.zip",
+        "InfName": "argox.inf",
+        "DriverName": "Argox OS-214 Plus",
+        "DefaultPort": "USB",
+        "PaperWidth": "80mm",
+        "EscPosCut": "",
+        "EscPosDrawer": ""
+      }
+    ]
+  }
+]

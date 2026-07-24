@@ -1,0 +1,9 @@
+# Visual Studio / Build temp files
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+.vs/
+bin/
+obj/
+*.log
